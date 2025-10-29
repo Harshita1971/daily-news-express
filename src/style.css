@@ -1,0 +1,57 @@
+/* 🌟 Custom style enhancements for Tailwind project */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg shadow-md hover:bg-blue-700 transition;
+}
+
+/* Heading */
+.news-heading {
+  font-size: 2.8rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #2563eb, #00bcd4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Search bar */
+.search-bar {
+  @apply w-full py-3 pl-12 pr-4 rounded-2xl border border-gray-300 shadow focus:ring-2 focus:ring-blue-400 bg-white dark:bg-gray-800 dark:text-white dark:border-gray-700 transition;
+}
+
+.search-icon {
+  @apply absolute left-4 top-1/2 transform -translate-y-1/2 w-6 h-6 text-gray-500 dark:text-gray-400;
+}
+
+/* Categories */
+.category-btn {
+  @apply text-lg font-semibold px-5 py-2.5 rounded-full bg-blue-100 dark:bg-gray-800 text-blue-700 dark:text-white hover:bg-blue-500 hover:text-white transition transform hover:scale-105 shadow-md;
+}
+
+.category-btn.active {
+  @apply bg-blue-600 text-white shadow-lg scale-105;
+}
+
+/* Articles */
+.article-card {
+  @apply bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-5 hover:shadow-2xl hover:scale-[1.02] transition-all duration-300;
+}
+
+.article-img {
+  @apply rounded-xl mb-4 w-full h-56 object-cover;
+}
+
+.article-title {
+  @apply text-xl font-bold mb-2;
+}
+
+.article-desc {
+  @apply text-gray-700 dark:text-gray-300 mb-3;
+}
+
+.read-more {
+  @apply text-blue-600 dark:text-blue-400 font-semibold hover:underline;
+}

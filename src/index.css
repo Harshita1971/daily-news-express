@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌤 Custom global styles */
+body {
+  @apply transition-colors duration-300;
+  background-color: #e0f7ff; /* sky blue light mode */
+}
+
+.dark body {
+  @apply text-white;
+  background-color: #7a764f; /* dark blue background */
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-blue-400 dark:bg-blue-700 rounded;
+}
+::-webkit-scrollbar-track {
+  @apply bg-blue-100 dark:bg-gray-800;
+}
+
+/* Button hover transition */
+button {
+  @apply transition-all duration-300;
+}
+
+/* Article card hover */
+.article-card {
+  @apply border rounded-xl p-4 shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 bg-white dark:bg-gray-800;
+}
+
+img {
+  max-height: 160px !important;
+  object-fit: cover;
+}
